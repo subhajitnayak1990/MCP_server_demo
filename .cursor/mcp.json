@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+      "calculator": {
+        "command": "C:\\Users\\subha\\Projects\\MCP_server_demo\\venvmcpserver\\Scripts\\python.exe",
+        "args": ["C:\\Users\\subha\\Projects\\MCP_server_demo\\calculator.py"]
+      }
+    }
+  }
